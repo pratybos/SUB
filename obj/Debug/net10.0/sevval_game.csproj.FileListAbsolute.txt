@@ -1,0 +1,14 @@
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\bin\Debug\net10.0\sevval_game.exe
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\bin\Debug\net10.0\sevval_game.deps.json
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\bin\Debug\net10.0\sevval_game.runtimeconfig.json
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\bin\Debug\net10.0\sevval_game.dll
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\bin\Debug\net10.0\sevval_game.pdb
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\obj\Debug\net10.0\sevval_game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\obj\Debug\net10.0\sevval_game.AssemblyInfoInputs.cache
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\obj\Debug\net10.0\sevval_game.AssemblyInfo.cs
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\obj\Debug\net10.0\sevval_game.csproj.CoreCompileInputs.cache
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\obj\Debug\net10.0\sevval_game.dll
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\obj\Debug\net10.0\refint\sevval_game.dll
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\obj\Debug\net10.0\sevval_game.pdb
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\obj\Debug\net10.0\sevval_game.genruntimeconfig.cache
+C:\Users\ACER\OneDrive - uludag.edu.tr\Masaüstü\SUB\obj\Debug\net10.0\ref\sevval_game.dll

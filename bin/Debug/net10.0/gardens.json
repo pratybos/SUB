@@ -1,0 +1,12 @@
+[
+  {
+    "GardenName": "Starter_Meadow",
+    "TargetFlowerCount": 5,
+    "Difficulty": "Easy"
+  },
+  {
+    "GardenName": "Hidden_Meadow_97",
+    "TargetFlowerCount": 7,
+    "Difficulty": "Hard"
+  }
+]
